@@ -1,0 +1,2 @@
+activation,solver,alpha,learning_rate,layer1_units,layer2_units,batch_size,test_r2,test_mape
+tanh,adam,0.0001,0.001,73,31,32,0.9971244881752469,0.9812806371937997

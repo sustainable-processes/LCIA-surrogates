@@ -1,0 +1,29 @@
+{
+  "input_cols": [
+    "Waterlig_SPEC",
+    "Waterpulp_SPEC",
+    "LTW",
+    "RR_C1",
+    "n_stages_C1",
+    "Dryer_T",
+    "cellulose"
+  ],
+  "output_cols": [
+    "Water_consumption",
+    "Ethanol_consumption",
+    "Acid_consumption",
+    "Lignin_mass",
+    "Cellulose_mass",
+    "Sugar_mass",
+    "Lignin_frac",
+    "Cellulose_frac",
+    "Sugar_frac",
+    "Pump_electricity",
+    "Reactor_duty",
+    "Cooler_duty",
+    "Heater_duty",
+    "Reboiler_duty_C1",
+    "Condenser_duty_C1"
+  ],
+  "log_outputs": true
+}

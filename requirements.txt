@@ -1,0 +1,30 @@
+# Core data science and numeric packages
+pandas>=1.3
+numpy>=1.20
+scipy>=1.7
+matplotlib>=3.4
+seaborn>=0.11
+scikit-learn>=1.0
+joblib>=1.0
+
+# Neural network (TensorFlow 2.x)
+tensorflow>=2.9
+
+# Optimization / GA used in kinetics
+pymoo>=0.5
+
+# Sensitivity analysis (Sobol)
+SALib>=1.4
+
+# ANN hyperparameter tuning
+keras-tuner>=1.1
+
+# Symbolic regression (installs Julia on first use)
+pysr
+sympy
+
+# Aspen COM automation (Windows only)
+pywin32; sys_platform == "win32"
+
+# Optional: use if running heavy parallel simulations
+# dask>=2021.10.0
